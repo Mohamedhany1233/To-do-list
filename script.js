@@ -9,8 +9,10 @@ let themeToggle = document.getElementById('themeToggle')
 
 if (JSON.parse(localStorage.getItem('theme')) === 'dark') {
     document.body.classList.add('dark-theme')
+    themeToggle.innerHTML = '☀️'
 } else {
     document.body.classList.remove('dark-theme')
+    themeToggle.innerHTML = '🌙'
 }
 
 function darkTheme() {
@@ -115,4 +117,5 @@ delAll.onclick = function() {
     DataNotes = []
     showNotes()
     setItemInLS()
+
 }
